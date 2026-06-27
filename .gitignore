@@ -1,0 +1,11 @@
+# Generated certificates — run ./gen-certs.sh locally
+certs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

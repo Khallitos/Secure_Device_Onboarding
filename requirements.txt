@@ -1,0 +1,2 @@
+# Optional dependency for NETCONF client demonstration
+ncclient
